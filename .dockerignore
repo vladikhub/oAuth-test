@@ -1,0 +1,11 @@
+docker
+!docker/version
+!scripts/entrypoint.sh
+data
+media
+certs
+bin
+
+.venv/
+venv/
+
